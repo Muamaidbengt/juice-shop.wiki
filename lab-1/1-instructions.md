@@ -1,4 +1,3 @@
-<!-- --- title: My page title -->
 # Lab 1: Prepare your Juice Shop
 
 1. (Sign up for a free Heroku account)[https://signup.heroku.com/] if you don't already have one.
