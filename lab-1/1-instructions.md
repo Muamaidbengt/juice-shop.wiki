@@ -6,4 +6,4 @@
 4. Wait for the deployment to complete (it should take about a minute).
 5. Go to your Juice shop(e.g. https://<code>johndoe-juice</code>.herokuapp.com).
 
-[[Next lab|lab-2/2-instructions]]
+[[Next lab|2-instructions]]
