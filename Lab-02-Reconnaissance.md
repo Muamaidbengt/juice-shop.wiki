@@ -1,4 +1,4 @@
-# Happy case testing
+# Reconnaissance
 Now that your Juice Shop is up and running, take a few minutes to get to know it better. Judging from the name alone, it's probably a web shop that sells fruit beverages. But is that all there is?
 - Open the web shop (e.g. https://<code>johndoe-juice</code>.herokuapp.com) in your favorite web browser.
 - Play around.
