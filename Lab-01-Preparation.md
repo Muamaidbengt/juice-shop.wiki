@@ -6,4 +6,7 @@
 4. Wait for the deployment to complete (it should take about a minute).
 5. Go to your Juice shop(e.g. https://<code>johndoe-juice</code>.herokuapp.com).
 
+## Re-deploying your app
+If you, for whatever reason, need to start over from a "clean slate", you can redeploy the app from the Heroku UI itself or by clicking the button above again.
+
 [[Next lab|Lab-02-instructions]]
