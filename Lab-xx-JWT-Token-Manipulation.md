@@ -1,4 +1,4 @@
-# JWT token manipulation
+# JWT Token Manipulation
 After you've logged in to the Juice Shop, it uses Json Web Tokens to authenticate any subsequent requests. The tokens are Base64-encoded and contain a unique identifier for your session, and various other information that pertains to you as a user of the site. Ideally, JWT tokens such as these should be *cryptographically signed* by the issuer (in this case, the juice shop), and any tokens without a valid signature shouldn't be authorized. Let's test if this is true for the web shop.
 
 1. You'll need 3 browser windows open simultaneously for this lab.
