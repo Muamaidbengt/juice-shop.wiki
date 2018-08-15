@@ -33,7 +33,7 @@ For this lab, we're going to use the administration view though.
 3. Search for `';--` in the Juice Shop.
 4. Notice that the developer tools shows a failed request. 
 5. Click the request in the developer tools to inspect it.
->    Depending on which browser/version you're using, you might need to expand the response to view all of it
+>    Depending on which browser/version you're using, you might need to expand the response to view all of it.
 6. Notice how the response contains the SQL statement being used (and where your search input was inserted).
 7. Use this information to craft a new search string that short-circuits the "DeletedAt" filter in the SQL.
 >    E.g. try searching for `') or name like ('`.
