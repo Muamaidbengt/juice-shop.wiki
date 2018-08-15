@@ -11,7 +11,7 @@ Let's test how the Juice Shop deals with JWTs.
 5. Go to [jwt.io](https://jwt.io) and paste the token into the left-hand side. Notice how the contents of the token appear in the right hand side, and an indicator saying that the token signature was validated successfully. Great! But will the site still accept a token with an invalid signature? Let's find out.
 
 ## Create a JWT header without signature
-6. Go to [base64encode.org](https://www.base64encode.org/) and indicate that the JWT contains no signature by entering
+6. Go to [base64encode.org](https://www.base64encode.org/) and create a header that indicates that the JWT contains no signature by entering
 ```
 {
   "alg": "none"
@@ -22,7 +22,7 @@ Let's test how the Juice Shop deals with JWTs.
 
 ## Create the forged JWT payload
 9. From the decoded token in jwt.io, copy the payload into base64encode.org.
-10. Change the email address to `jwtn3d@juice-sh.op` and the id to 42.
+10. Change the email address to `jwtn3d@juice-sh.op` and the id to a different integer.
 11. Copy the resulting Base64-encoded text and insert it after the dot in your text file.
 12. Add a new dot after the text, indicating that the JWT signature part begins (but leave it empty).
 13. You now have a complete (but unsigned) JWT. Since it is unsigned, it should end immediately after the 2nd punctuation mark (.).
