@@ -8,7 +8,7 @@ In this lab, we're going to try using some basic SQL injection to circumvent the
 - Login.
 - Check if the system treats you as a logged in user, e.g. by going to the administration view.
 
-## Questions
+### Questions
 - What happened on the back-end during this scenario? 
   - What do you think the SQL code looked like that got executed?
 
@@ -24,7 +24,7 @@ For this lab, we're going to use the administration view though.
 - Enter Jims email address followed by `';--` as the email and any password.
 - Check if the system treats you as a logged in user, e.g. by going to the administration view.
 
-# Questions
+### Questions
 - What do you think the SQL code looked like that got executed?
 
 ## Challenge "Order the Christmas special offer of 2014"
@@ -40,6 +40,6 @@ For this lab, we're going to use the administration view though.
 - Add the "Christmas Super-Surprise-Box (2014 Edition)" to your basket.
 - Checkout.
 
-# Questions
+## Questions
 - What is the risk to the Juice Shop during this scenario?
 - What is the risk to a general Web app for this type of scenario?
