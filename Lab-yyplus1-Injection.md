@@ -36,7 +36,7 @@ For this lab, we're going to use the administration view though.
 >    Depending on which browser/version you're using, you might need to expand the response to view all of it.
 6. Notice how the response contains the SQL statement being used (and where your search input was inserted).
 7. Use this information to craft a new search string that short-circuits the "DeletedAt" filter in the SQL.
->    [Hint](Hints/christmas-hint.md)
+>    [Hint](Hints#Christmas)
 8. Add the "Christmas Super-Surprise-Box (2014 Edition)" to your basket.
 9. Checkout.
 
