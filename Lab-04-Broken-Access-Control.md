@@ -24,3 +24,8 @@
 8. Refresh the page.
 9. Go to the basket/checkout page.
 
+## Questions
+- What risk does this present to
+    - the Juice Shop?
+    - the customers of the Juice Shop?
+
