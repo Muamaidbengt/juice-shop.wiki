@@ -13,5 +13,3 @@ If you, for whatever reason, need to start over from a "clean slate", you can re
 - Your favorite browser (e.g. Chrome or Edge) and its developer tools.
 - Postman.
 - A text editor (e.g. notepad).
-
-[[Next lab|Lab-02-instructions]]
