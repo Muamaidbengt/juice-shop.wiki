@@ -38,4 +38,5 @@
 
 ## Suggested reading
 
+- [OWASP Top 10-2017:A7 Cross-Site Scripting (XSS)](https://www.owasp.org/index.php/Top_10-2017_A7-Cross-Site_Scripting_(XSS))
 - [XSS on the OWASP wiki](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS))
