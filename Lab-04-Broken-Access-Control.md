@@ -28,4 +28,4 @@
 - What risk does this present to
     - the Juice Shop?
     - the customers of the Juice Shop?
-
+- How could this vulnerability be negated?
