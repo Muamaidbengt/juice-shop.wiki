@@ -29,3 +29,6 @@
     - the Juice Shop?
     - the customers of the Juice Shop?
 - How could this vulnerability be negated?
+
+## Recommended reading
+- [OWASP Top 10-2017:A5 Broken Access Control](https://www.owasp.org/index.php/Top_10-2017_A5-Broken_Access_Control)
