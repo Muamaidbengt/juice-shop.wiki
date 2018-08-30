@@ -36,3 +36,6 @@ Let's test how the Juice Shop deals with JWTs.
 ## Questions
 - What is the risk to the Juice Shop in this scenario?
 - What is the risk to a general Web app in this type of scenario?
+
+## Recommended reading
+- [JWT Cheat Sheet on the OWASP Wiki](https://www.owasp.org/index.php/JSON_Web_Token_(JWT)_Cheat_Sheet_for_Java)
