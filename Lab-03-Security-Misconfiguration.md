@@ -12,4 +12,4 @@
 - What is the risk to a general web app in this type of scenario?
 
 ## Recommended reading
-- [OWASP Top 10 2017:A6 Security Misconfiguration](https://www.owasp.org/index.php/Top_10-2017_A6-Security_Misconfiguration)
+- [OWASP Top 10-2017:A6 Security Misconfiguration](https://www.owasp.org/index.php/Top_10-2017_A6-Security_Misconfiguration)
