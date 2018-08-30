@@ -43,3 +43,6 @@ For this lab, we're going to use the administration view though.
 ## Questions
 - What is the risk to the Juice Shop during this scenario?
 - What is the risk to a general Web app for this type of scenario?
+
+## Recommended reading
+- [OWASP Top 10-2017:A1 Injection](https://www.owasp.org/index.php/Top_10-2017_A1-Injection)
