@@ -35,3 +35,7 @@
 
 ## Questions
 - What do you think happened when you used the browser to create a user? Why didn't it work as expected?
+
+## Suggested reading
+
+- [XSS on the OWASP wiki](https://www.owasp.org/index.php/Cross-site_Scripting_(XSS))
