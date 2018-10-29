@@ -10,6 +10,6 @@
 If you, for whatever reason, need to start over from a "clean slate", you can redeploy the app from the Heroku UI itself or by clicking the button above again.
 
 ## Tools
-- Your favorite browser (e.g. Chrome or Edge) and its developer tools.
+- Your favorite web browser (e.g. Chrome or Edge) and its developer tools.
 - Postman.
 - A text editor (e.g. notepad).
