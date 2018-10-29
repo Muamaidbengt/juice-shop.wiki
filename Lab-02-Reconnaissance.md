@@ -7,7 +7,7 @@ Now that your Juice Shop is up and running, take a few minutes to get to know it
 - What does the shop (allow the user to) do?
   - What do you need to do to be able to buy from the store? 
   - Can you do anything after ordering? 
-  - Is the site for customers only or does it cater to other types of users as well?
+  - What categories of users do you think the site has? Are there more than one type of Customer? Are there other roles?
   - What do you need to do to become a user?
   - How does the system seem to authenticate you as a user?
 - How is the site constructed?
