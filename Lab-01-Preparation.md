@@ -12,4 +12,5 @@ If you, for whatever reason, need to start over from a "clean slate", you can re
 ## Tools
 - Your favorite web browser (e.g. Chrome or Edge) and its developer tools.
 - Postman.
+- OWASP ZAP.
 - A text editor (e.g. notepad).
