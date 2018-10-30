@@ -1,7 +1,7 @@
 ## Challenge "Give a devastating zero-star feedback to the store"
 1. Go to the "Contact us" section.
 2. Open the Developer tools (F12) in your browser.
-3. Enter a comment and solve the captcha, but do not select any stars for your rating.
+3. Enter a comment and solve the CAPTCHA equation, but do not select any stars for your rating.
 4. Notice how the submit button is disabled? Go to the Elements tab of the Developer tools and select the corresponding `<button>` tag. 
 5. Remove the `disabled="disabled"` attribute from the button.
 5. Submit the review.
