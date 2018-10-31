@@ -16,4 +16,6 @@ Now that your Juice Shop is up and running, take a few minutes to get to know it
   - What components/libraries/techniques does it appear to be using?
 - Imagine you're the owner of the business itself. What risks to the web shop would you be worried about?
 
-What you're doing now is called footprinting or reconnaissance, and is an important step in order to plan and execute a successful attack on any system. In a real-world situation, an attacker could spend very long time in this phase, extracting and combining information from multiple sources (LinkedIn, Facebook, yellow pages, financial reports, court rulings, public websites, competitor websites, Domain registrar records, the dumpster outside the office etc.).
+What you're doing now is called footprinting or reconnaissance, and is an important step in order to plan and execute a successful attack on any system. 
+
+In a real-world situation, an attacker could spend very long time in this phase, extracting and combining information from multiple sources (LinkedIn, Facebook, yellow pages, financial reports, court rulings, public websites, competitor websites, Domain registrar records, the dumpster outside the office etc.).
