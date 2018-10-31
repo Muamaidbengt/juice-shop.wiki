@@ -18,4 +18,9 @@ Now that your Juice Shop is up and running, take a few minutes to get to know it
 
 What you're doing now is called footprinting or reconnaissance, and is an important step in order to plan and execute a successful attack on any system. 
 
-In a real-world situation, an attacker could spend very long time in this phase, extracting and combining information from multiple sources (LinkedIn, Facebook, yellow pages, financial reports, court rulings, public websites, competitor websites, Domain registrar records, the dumpster outside the office etc.).
+In a real-world situation, an attacker could spend very long time in this phase, extracting and combining information from multiple sources, including:
+- Social media sites, such as LinkedIn, Facebook
+- Online directories, yellow pages, Ratsit, Domain registrar records, Google Maps etc.
+- Public records such as financial reports, court rulings
+- Official public websites of the main target and of any competitors, contractors or other known associates
+- Rummaging through the dumpster outside the main office, calling the main switchboard, etc.
