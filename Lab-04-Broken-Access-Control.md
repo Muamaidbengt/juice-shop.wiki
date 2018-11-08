@@ -5,10 +5,10 @@
 2. Go to the `dist/juice-shop.min.js` resource in the source tree.
 3. Notice how the file has been minified and is hard to read.
 4. Use the ["Pretty print"/code formatting feature](http://blittle.github.io/chrome-dev-tools/sources/pretty-print.html) to make it more readable.
-5. Scroll down a bit to find the route configuration (try searching within the file view for "routeprovider" if you can't find it).
+5. Scroll down a bit to find the route configuration (try searching within the file view for `routeprovider` if you can't find it).
 6. This section shows some of the logical contents of the site, not all of which are accessible via the navigation.
-7. Notice how there's a route that looks particularly interesting called "/administration".
-8. Try entering "/administration" after the hash sign (#) in the address bar of your browser.
+7. Notice how there's a route that looks particularly interesting called `/administration`.
+8. Try appending `/administration` after the hash sign (#) in the address bar of your browser.
 
 ## Questions
 - What security measures seems to have been used to protect the Administration section from unintended use?
