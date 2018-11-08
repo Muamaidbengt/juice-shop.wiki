@@ -1,6 +1,6 @@
 # Challenge XSS Tier 0
 1. Make sure you're browsing the Juice Shop via HTTPS.
-> This prevents any intermediary firewall from detecting XSS attempts if you're running from a company network or similar.
+> Using HTTPS is not strictly necessary, but prevents any intermediary firewall from detecting XSS attempts if you're running from a company network or similar.
 2. Keep the Devtools open
 3. Log in as any user.
 4. Go to the order tracking form.
