@@ -6,10 +6,11 @@
 4. Go to the order tracking form.
 5. Enter `<script>alert("XSS")</script>`.
 6. Use the Devtools to inspect the server response.
+7. Notice how the code you injected is included in the server response (i.e. it is *reflected* back to the client). 
 
 # Challenge XSS Tier 1
 1. In the product search bar, enter `<h1>huge text</h1>` and hit search.
-2. Notice how the text you entered appears in the search results page, and that it seems to be formatted as a heading (i.e. quite large text). This means that your input is *reflected* back in the response from the server. Also notice what the current URL is in the address field of your browser.
+2. Notice how the text you entered appears in the search results page, and that it seems to be formatted as a heading (i.e. quite large text). Also notice what the current URL is in the address field of your browser.
 3. Now search for `<script>alert("XSS")</script>` in the product search bar.
 4. Use the Devtools to inspect the server response.
 
