@@ -38,4 +38,5 @@ Let's test how the Juice Shop deals with JWTs.
 - What is the risk to a general Web app in this type of scenario?
 
 ## Recommended reading
+- [OWASP Top 10-2017:A9 Using Components with Known Vulnerabilities](https://www.owasp.org/index.php/Top_10-2017_A9-Using_Components_with_Known_Vulnerabilities)
 - [JWT Cheat Sheet on the OWASP Wiki](https://www.owasp.org/index.php/JSON_Web_Token_(JWT)_Cheat_Sheet_for_Java)
