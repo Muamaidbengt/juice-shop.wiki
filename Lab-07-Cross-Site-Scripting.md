@@ -1,18 +1,24 @@
 # Challenge XSS Tier 0
 1. Make sure you're browsing the Juice Shop via HTTPS.
 > Using HTTPS is not strictly necessary, but prevents any intermediary firewall from detecting XSS attempts if you're running from a company network or similar.
-2. Keep the Devtools open
+2. Open the devtools in your browser (and keep it open during this lab).
 3. Log in as any user.
-4. Go to the order tracking form.
-5. Enter `<script>alert("XSS")</script>`.
-6. Use the Devtools to inspect the server response.
-7. Notice how the code you injected is included in the server response (i.e. it is *reflected* back to the client). 
+4. Use the order tracking form to inject javascript code
+   - Go to the order tracking form.
+   - Enter `<script>alert("XSS")</script>`.
+   - Use the Devtools to inspect the server response.
+5. Notice how the code you injected is included in the server response (i.e. it is *reflected* back to the client). 
 
 # Challenge XSS Tier 1
-1. In the product search bar, enter `<h1>huge text</h1>` and hit search.
-2. Notice how the text you entered appears in the search results page, and that it seems to be formatted as a heading (i.e. quite large text). Also notice what the current URL is in the address field of your browser.
-3. Now search for `<script>alert("XSS")</script>` in the product search bar.
-4. Use the Devtools to inspect the server response.
+1. Now use the product search bar to inject javascript code.
+   - In the product search bar, enter `<h1>huge text</h1>` and hit search.
+   - Notice how the text you entered appears in the search results page, and that it seems to be formatted as a heading (i.e. quite large text). Also notice what the current URL is in the address field of your browser.
+   - Now search for `<script>alert("XSS")</script>` in the product search bar.
+   - Use the Devtools to inspect the server response.
+2. Showing annoying popups to yourself might seem pointless, but can it be used to annoy someone else as well?
+   - Copy the URL from the address field in your web browser
+   - Open a new incognito browser tab (Chrome) or InPrivate tab (Edge/IE)
+   - Paste the url in the new tab (i.e. simulate a different user clicking this link in an e-mail you sent them).
 
 ## Questions
 - What's the difference between the two challenges (Tier 0 and Tier 1)?
