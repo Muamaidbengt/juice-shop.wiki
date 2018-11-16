@@ -24,15 +24,18 @@
 4. Inspect the request in devtools.
 5. Create a new user, but enter `<script>alert("XSS")</script>` as the e-mail address.
 6. Use the devtools to enable the submit button and create the user.
-7. Inspect the request in devtools. Do you notice anything strange about it?
-8. Use Postman to craft a new POST request.
-9. Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
-10. Copy the URL from the request in devtools and paste it into Postman.
-11. Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
-12. Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
-13. Submit the request using Postman.
-14. Login as any user.
-15. Go to the administration view.
+7. Inspect the request in devtools. Do you notice anything missing from it? Why might it be missing?
+8. Let's see if we can create a new account using Postman. 
+9. Start Postman (you don't need to register for an account).
+10. Create a new Request, and save it in a new Collection.
+11. Set the request type to POST.
+12. Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
+13. Copy the URL from the request in devtools and paste it into Postman.
+14. Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
+15. Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
+16. Submit the request using Postman.
+17. Login as any user.
+18. Go to the administration view.
 
 ## Questions
 - What do you think happened when you used the browser to create a user? Why didn't it work as expected?
