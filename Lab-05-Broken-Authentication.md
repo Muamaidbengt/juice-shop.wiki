@@ -5,7 +5,7 @@ One (naive) way to gain entry to a password-protected system is to simply try al
 
 This lab assumes that the attacker (i.e. you) knows there is an admin account named `admin@juice-sh.op`, but doesn't know the password for it.
 
-1. Download the [password dictionary](https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/worst-passwords-2017-top100-slashdata.txt) to your computer. 
+1. Download the [password dictionary containing the top 100 most commonly used passwords](https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/worst-passwords-2017-top100-slashdata.txt) to your computer. 
 2. Start OWASP ZAP.
 3. Launch Firefox with ZAP as its proxy by selecting Firefox in the dropdown and then clicking the "Launch Browser" button.
 4. Enter your Juice Shop url.
