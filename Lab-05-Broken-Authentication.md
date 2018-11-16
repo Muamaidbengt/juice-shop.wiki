@@ -1,9 +1,9 @@
 # Broken authentication
 
 ## Challenge "Password strength"
-1. Download the [password dictionary](https://github.com/danielmiessler/SecLists/blob/master/Passwords/Common-Credentials/worst-passwords-2017-top100-slashdata.txt) to your computer.
+1. Download the [password dictionary](https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/worst-passwords-2017-top100-slashdata.txt) to your computer. 
 2. Start OWASP ZAP.
-3. Launch the ZAP JxBrowser by clicking the "Launch Browser" button.
+3. Launch Firefox with ZAP as its proxy by selecting Firefox in the dropdown and then clicking the "Launch Browser" button.
 4. Enter your Juice Shop url.
 5. Go to the Login page and attempt to login using `admin@juice-sh.op` as the username and a random non-empty password.
 6. Check the History tab in ZAP.
