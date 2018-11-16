@@ -28,9 +28,9 @@
 8. Use Postman to craft a new POST request.
 9. Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
 10. Copy the URL from the request in devtools and paste it into Postman.
-11. Copy the payload from the request in devtools and paste it into the Postman body.
-12. Alter the payload and add `"email": "<script>alert(\"XSS\")</script>"`.
-13. Submit the request using Postman
+11. Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
+12. Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
+13. Submit the request using Postman.
 14. Login as any user.
 15. Go to the administration view.
 
