@@ -3,7 +3,7 @@
 ## Challenge "Password strength"
 One (naive) way to gain entry to a password-protected system is to simply try all possible password combinations, for example by first trying "a", then "b", and so on until you reach "ZZZZZZZZZZ" or something similar. However, since passwords are often not chosen at random, you can speed up this time-consuming process by making more selective guesses. You can easily find lists of varying length containing the most commonly used passwords. By feeding these to a fuzzer, the fuzzer can try each of them for you.
 
-This lab assumes that we (the attacker) knows there is an admin account named `admin@juice-sh.op`, but doesn't know the password for it.
+This lab assumes that the attacker (i.e. you) knows there is an admin account named `admin@juice-sh.op`, but doesn't know the password for it.
 
 1. Download the [password dictionary](https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/worst-passwords-2017-top100-slashdata.txt) to your computer. 
 2. Start OWASP ZAP.
