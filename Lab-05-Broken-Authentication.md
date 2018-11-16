@@ -15,9 +15,10 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 8. Right click the POST request and choose Attack -> Fuzz.
 9. In the bottom-left section, you can see the Body of the HTTP POST request you triggered manually.
 10. In the Body, select the string `replaceme` and then click Add.
-10. Click Add and add a File Fuzzer, using the dictionary you downloaded in step 1 as the source.
-11. Start the Fuzzer.
-12. Check if any of the fuzzed requests generated anything useful.
+10. Click Add and add a File Fuzzer, using the dictionary you downloaded in step 1 as the source. This means ZAP will repeat the HTTP POST request once for each password from the password dictionary (i.e. 100 times).
+11. Start the Fuzzer and wait a couple of seconds for it to complete.
+12. The fuzzer output pane displays the HTTP status code and response body for each request, along with the password that was used for it.
+13. Check if any of the fuzzed requests generated anything useful.
 
 ## Questions
 - How could this vulnerability be negated in the application?
