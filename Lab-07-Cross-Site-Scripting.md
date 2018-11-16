@@ -18,24 +18,29 @@
 - What's the difference between the two challenges (Tier 0 and Tier 1)?
 
 # Challenge XSS Tier 2
-1. Go to the new user registration form.
-2. Open the devtools.
-3. Create a new user, using valid values for e-mail, password etc.
-4. Inspect the request in devtools.
-5. Create a new user, but enter `<script>alert("XSS")</script>` as the e-mail address.
-6. Use the devtools to enable the submit button and create the user.
-7. Inspect the request in devtools. Do you notice anything missing from it? Why might it be missing?
-8. Let's see if we can create a new account using Postman. 
-9. Start Postman (you don't need to register for an account).
-10. Create a new Request, and save it in a new Collection.
-11. Set the request type to POST.
-12. Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
-13. Copy the URL from the request in devtools and paste it into Postman.
-14. Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
-15. Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
-16. Submit the request using Postman.
-17. Login as any user.
-18. Go to the administration view.
+1. Create a new user, and inspect the requests that are made in the application
+   - Go to the new user registration form.
+   - Open the devtools.
+   - Create a new user, using valid values for e-mail, password etc.
+   - Inspect the request in devtools.
+2. Create a new user and attempt to inject javascript in the e-mail address field.
+   - Create a new user just like before, but enter `<script>alert("XSS")</script>` as the e-mail address.
+   - Use the devtools to enable the submit button and create the user.
+   - Inspect the request in devtools. Do you notice anything missing from it? Why might it be missing?
+3. Let's see if we can create a new account using Postman instead of your browser. 
+   - Start Postman (you don't need to register for an account).
+   - Create a new Request, and save it in a new Collection.
+   - Set the request type to POST.
+   - Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
+   - Copy the URL from the request in devtools and paste it into Postman.
+   - Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
+   - Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
+   - Submit the request using Postman.
+4. Check if the attack succeeded
+   - Go back to your browser.
+   - Login as any user.
+   - Go to the administration view.
+   - After closing the popup, do you notice anything unusual in the user table?
 
 ## Questions
 - What do you think happened when you used the browser to create a user? Why didn't it work as expected?
