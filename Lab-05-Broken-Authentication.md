@@ -9,11 +9,12 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 2. Start OWASP ZAP.
 3. Launch Firefox with ZAP as its proxy by selecting Firefox in the dropdown and then clicking the "Launch Browser" button.
 4. Enter your Juice Shop url.
-5. Go to the Login page and attempt to login using `admin@juice-sh.op` as the username and a random non-empty password. 
+5. Go to the Login page and attempt to login using `admin@juice-sh.op` as the username and `replaceme` as the password. 
 6. Check the History tab in ZAP.
 7. Select the most recent HTTP POST request and inspect the request and response.
 8. Right click the POST request and choose Attack -> Fuzz.
-9. Select the password you entered in the Body and click Add.
+9. In the bottom-left section, you can see the Body of the HTTP POST request you triggered manually.
+10. In the Body, select the string `replaceme` and then click Add.
 10. Click Add and add a File Fuzzer, using the dictionary you downloaded in step 1 as the source.
 11. Start the Fuzzer.
 12. Check if any of the fuzzed requests generated anything useful.
