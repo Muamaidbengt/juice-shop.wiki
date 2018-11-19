@@ -1,4 +1,7 @@
+
 ## Challenge "Give a devastating zero-star feedback to the store"
+The Juice Shop allows customers to give feedback in the form of comments and a 1-5 star "rating" of their experience. But would it be possible to deface the store by giving it less than one star?
+
 ### Attempt to submit a zero-star rating from the web UI
 1. Go to the "Contact us" section.
 2. Open the Developer tools (F12) in your browser.
@@ -28,6 +31,8 @@
 - What do you think of the [CAPTCHA](https://en.wikipedia.org/wiki/CAPTCHA) implementation in this application?
 
 ## Challenge "Upload a file that has no .pdf extension"
+The Juice Shop also allows customers to send more formal complaints, requests for refunding etc. through a form. To supplement their claim, customers are permitted to send PDF documents containing receipts etc. For security purposes, the files are limited to 100Kb in size, and must be PDF documents. Let's see if there's a way around the format restriction.
+
 ### Upload a valid PDF file using the web UI
 1. Log in as any user.
 2. Go to the complaints section.
