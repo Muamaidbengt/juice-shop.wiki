@@ -1,20 +1,27 @@
 ## Challenge "Give a devastating zero-star feedback to the store"
-1. Go to the "Contact us" section.
-2. Open the Developer tools (F12) in your browser.
-3. Enter a comment and solve the CAPTCHA equation, but do not select any stars for your rating.
-4. Notice how the submit button is disabled? Go to the Elements tab of the Developer tools and select the corresponding `<button>` tag. 
-5. Remove the `disabled="disabled"` attribute from the button.
-5. Submit the review.
-6. Go to the Network tab of the developer tools and inspect the request.
-7. Click the stars to give a three-star rating.
-8. Inspect the corresponding request. Notice any difference?
-9. Copy the request payload JSON.
-10. Open Postman and create a new request.
-11. Change the request type to POST.
-12. Set the Body content type to Raw and change the mime type from Text to JSON(application/json).
-13. Paste the request payload as the body, but change the rating to 0.
-14. Copy the request URL from the developer tools into Postman.
-15. Send the request from Postman.
+1. Attempt to submit a zero-star rating from the web UI
+   - Go to the "Contact us" section.
+   - Open the Developer tools (F12) in your browser.
+   - Enter a comment and solve the CAPTCHA equation, but do not select any stars for your rating.
+   - Notice how the submit button is disabled? Go to the Elements tab of the Developer tools and select the corresponding `<button>` tag. 
+   - Remove the `disabled="disabled"` attribute from the button.
+   - Submit the review.
+   - Go to the Network tab of the developer tools and inspect the request.
+   - Do you think the rating was accepted by the system?
+2. Attempt to submit a three-star rating from the web UI
+   - Click the stars to give a three-star rating.
+   - Solve the CAPTCHA and submit as normal
+   - Inspect the corresponding request. 
+   - Notice any difference? Do you think this rating was accepted by the system?
+   - Keep the request open in devtools for the next step!
+3. Forge a zero-star rating using Postman
+   - Copy the request payload JSON from your previously created three-star rating.
+   - Open Postman and create a new request (save it to your previous collection if you want).
+   - Change the request type to POST.
+   - Set the Body content type to Raw and change the mime type from Text to JSON(application/json).
+   - Paste the request payload as the body, but change the rating to 0.
+   - Copy the request URL from the developer tools into Postman.
+   - Send the request from Postman.
 
 ## Questions
 - How could the application be protected against this type of attacks?
@@ -28,6 +35,7 @@
 5. Inspect the corresponding request(s) in the network tab.
 6. Copy the URL for the file upload
 7. Create a new request in Postman.
+
 8. Set the type to POST and set the request URL to the one you copied from Developer tools.
 9. Set the Body type to form-data
 10. Add a new row with the key `file`.
