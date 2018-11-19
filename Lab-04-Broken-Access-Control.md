@@ -1,6 +1,7 @@
 # Broken Access Control
 
 ## Challenge "Access the administration section of the store"
+### Search through the page source code for any interesting links
 1. With the Juice Shop open, go to the Sources tab of the Developer tools in your browser.
 2. Go to the `dist/juice-shop.min.js` resource in the source tree.
 3. Notice how the file has been minified and is hard to read.
@@ -8,6 +9,7 @@
 5. Scroll down a bit to find the route configuration (try searching within the file view for `routeprovider` if you can't find it).
 6. This section shows some of the logical contents of the site, not all of which are accessible via the navigation.
 7. Notice how there's a route that looks particularly interesting called `/administration`.
+### Attempt to open the URL you just discovered
 8. Try appending `/administration` after the hash sign (#) in the address bar of your browser.
 
 ## Questions
