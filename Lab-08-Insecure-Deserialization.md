@@ -28,19 +28,21 @@
 - What do you think of the [CAPTCHA](https://en.wikipedia.org/wiki/CAPTCHA) implementation in this application?
 
 ## Challenge "Upload a file that has no .pdf extension"
-1. Log in as any user.
-2. Go to the complaints section.
-3. Open the Developer tools (F12) and go to the Network tab.
-4. Submit a valid complaint (i.e. use a [PDF file smaller than 100Kb](https://github.com/ArturT/Test-PDF-Files/blob/master/not_encrypted.pdf)).
-5. Inspect the corresponding request(s) in the network tab.
-6. Copy the URL for the file upload
-7. Create a new request in Postman.
-
-8. Set the type to POST and set the request URL to the one you copied from Developer tools.
-9. Set the Body type to form-data
-10. Add a new row with the key `file`.
-11. Set the row type to "File" and set it to [a non-pdf file](https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us#/media/File:Aybabtu.png).
-12. Send the request.
+1. Upload a valid PDF file using the web UI
+  - Log in as any user.
+  - Go to the complaints section.
+  - Open the Developer tools (F12) and go to the Network tab.
+  - Submit a valid complaint (i.e. use a [PDF file smaller than 100Kb](https://github.com/ArturT/Test-PDF-Files/blob/master/not_encrypted.pdf)).
+  - Inspect the corresponding request(s) in the network tab.
+  - Keep the request open in devtools for the next part!
+2. Forge a complaint upload using Postman
+  - Create a new request in Postman.
+  - Set the type to POST
+  - Copy the request URL from the request in devtools
+  - Set the Body type to form-data
+  - Add a new row with the key `file`.
+  - Set the row type to "File" and set it to [a non-pdf file](https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us#/media/File:Aybabtu.png).
+  - Send the request.
 
 ## Questions
 - What is the risk posed to the application here?
