@@ -15,23 +15,26 @@ Let's test how the Juice Shop deals with JWTs.
 6. Go to [base64encode.org](https://www.base64encode.org/) and create a header that indicates that the JWT contains no signature by entering
 ```
 {
-  "alg": "none"
+  "alg": "none",
+  "typ": "JWT"
 }
 ```
 7. Copy the resulting Base64-encoded text into a new text file.
+9. Remove the trailing `=` character (since it is just padding).
 8. Enter a single dot/punctuation character (.) after the text, indicating that the JWT payload part begins.
 
 ### Create the forged JWT payload
 9. From the decoded token in jwt.io, copy the payload into base64encode.org.
 10. Change the email address to `jwtn3d@juice-sh.op` and the id to a different integer.
 11. Copy the resulting Base64-encoded text and insert it after the dot in your text file.
-12. Add a new dot after the text, indicating that the JWT signature part begins (but leave it empty).
-13. You now have a complete (but unsigned) JWT. Since it is unsigned, it should end immediately after the 2nd punctuation mark (.).
+12. Remove any trailing `=` characters.
+13. Add a new dot after the text, indicating that the JWT signature part begins, but leave the signature part empty.
+14. You now have a complete (but unsigned) JWT. Since it is unsigned, it should end immediately after the 2nd punctuation mark (.).
 
 ### Use the forged JWT to authenticate to the site
-14. In the developer tools for the Juice Shop, replace the value of the `token` cookie with your forged JWT token
-15. Reload the page.
-16. Check if you have access to content that requires an authenticated user (e.g. by adding an item to the cart).
+15. In the developer tools for the Juice Shop, replace the value of the `token` cookie with your forged JWT token
+16. Reload the page.
+17. Check if you have access to content that requires an authenticated user (e.g. by adding an item to the cart).
 
 ## Questions
 - What is the risk to the Juice Shop in this scenario?
