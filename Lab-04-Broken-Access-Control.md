@@ -16,9 +16,12 @@
 - What security measures seems to have been used to protect the Administration section from unintended use?
 
 ## Challenge "Access someone else's basket"
+### Create a basket for the victim
 1. Login as any user.
 2. Add some Strawberry juice to the basket.
 3. Logout.
+
+### Attempt to access the victim's basket as a different user
 4. Login as any other user (create a new if necessary).
 5. Go to the "Application"(Chrome) or "Debug"(Edge) tab of the developer tools and check under "Session storage".
 6. Notice there's a `bid` key there. Maybe "bid" is short for "basket id"?
