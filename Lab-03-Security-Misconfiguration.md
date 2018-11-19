@@ -1,9 +1,12 @@
 # Security Misconfiguration
 
 ## Challenge "Provoke an error that is not very gracefully handled"
+### Attempt to login with an incorrectly formatted email address
 1. Go to the login form.
-2. Enter `'` as the email and any password.
-3. Notice the error message.
+2. Enter `'` as the email 
+3. Enter any password.
+4. Attempt to log in.
+5. Notice the error message.
 
 ## Questions
 - What did the error message tell you?
