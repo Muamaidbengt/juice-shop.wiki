@@ -9,7 +9,7 @@ Let's test how the Juice Shop deals with JWTs.
 2. Log in to the Juice Shop as any user.
 3. Use the developer tools of your web browser to check for any cookies used by the site.
 4. Notice there's a cookie named `token`. Copy the _value_ of it.
-5. Go to [jwt.io](https://jwt.io) and paste the token into the left-hand side. Notice how the contents of the token appear in the right hand side, and an indicator saying that the token signature was validated successfully. Great! But will the site still accept a token with an invalid signature? Let's find out.
+5. Go to [jwt.io](https://jwt.io) and paste the token into the left-hand side. Notice how the contents of the token appear in the right hand side, including the signature (although it doesn't seem to be valid). Will the site still accept a token without a signature? Let's find out.
 
 ### Create a JWT header without signature
 6. Go to [base64encode.org](https://www.base64encode.org/) and create a header that indicates that the JWT contains no signature by entering
@@ -20,7 +20,7 @@ Let's test how the Juice Shop deals with JWTs.
 }
 ```
 7. Copy the resulting Base64-encoded text into a new text file.
-9. Remove the trailing `=` character (since it is just padding).
+9. Remove any trailing `=` characters (since it is just padding).
 8. Enter a single dot/punctuation character `.` after the text, indicating that the JWT payload part begins.
 
 ### Create the forged JWT payload
