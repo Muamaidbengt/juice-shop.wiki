@@ -1,12 +1,22 @@
 # Injection
 
 ## Challenge "Login Admin"
-In a previous lab, we noticed that the username/password verification subsystem appears to be vulnerable to SQL injection. Now, we're going to try using some basic SQL injection to see if we can exploit the vulnerability.
+In Lab 1, we noticed that the username/password verification subsystem appears to be vulnerable to SQL injection (judging by the error message). Let's take a closer look at the error message.
+
+### Inspect the error message to gain insights into how the login function is implemented
+1. Go to the login form.
+2. Enter `'changeme` (including the apostrophe `'`) as the email and `secret` as the password.
+3. Login.
+4. Inspect the error message. Can you see how/where your input (`'changeme` and `secret`) was used?
+
+### Circumvent the login logic using a simple SQL injection 
+The error message strongly suggests that the login function is susceptible to SQL injection attacks. Specifically, it looks like we might be able to short-circuit the logic that checks for the correct username/password combination, by inserting SQL fragments as the email. 
 
 1. Go to the login form.
 2. Enter `' or 1=1;--` as the email and any password.
 3. Login.
-4. Check if the system treats you as a logged in user, e.g. by going to the administration view.
+4. Check if the system treats you as a logged in user, e.g. by adding items to the basket.
+5. Which user do you think you are logged in as?
 
 ### Questions
 - What happened on the back-end during this scenario? 
@@ -17,9 +27,12 @@ In this lab, we're going to try logging in as a specific user (Jim). First, you 
 
 For this lab, we're going to use the administration view though.
 
+### Find Jims email address
 1. Login as any user. Create a new user if you need to.
 2. Go to the administration view. Note Jims email address there.
 3. Log out.
+
+### Perform a SQL injection attack to login specifically as Jim 
 4. Go to the login form.
 5. Enter Jims email address followed by `';--` as the email and any password.
 6. Check if the system treats you as a logged in user, e.g. by going to the administration view.
@@ -28,6 +41,11 @@ For this lab, we're going to use the administration view though.
 - What do you think the SQL code looked like that got executed?
 
 ## Challenge "Order the Christmas special offer of 2014"
+The Juice Shop might contain certain products that are not offered for sale (e.g. because they're out of stock or are not yet up for sale). Since they're not available, these products probably won't show up in search results etc. since that would just frustrate the customer. Let's see if we can find (and order) such a product anyway.
+
+We don't know how the products listing is implemented, but a naive guess is that when searching for `widget`, the system will execute a SQL query similar to `SELECT * FROM Product WHERE Name LIKE '%widget%' AND IsAvailable = 1`. If that is the case, then we could short-circuit the `IsAvailable` check by injecting a SQL comment. Comments in many SQL dialects are indicated by `--` or enclosed in `/* */`.
+
+### Attempt to list all products by injecting a SQL comment
 1. Login as any user. Create a new user if you need to.
 2. Open the network tab of your developer tools in your browser.
 3. Search for `';--` in the Juice Shop.
@@ -35,7 +53,10 @@ For this lab, we're going to use the administration view though.
 5. Click the request in the developer tools to inspect it.
 >    Depending on which browser/version you're using, you might need to expand the response to view all of it.
 6. Notice how the response contains the SQL statement being used (and where your search input was inserted).
-7. Use this information to craft a new search string that short-circuits the "DeletedAt" filter in the SQL.
+
+### Attempt to list all products by injecting a short-circuiting filter
+Now that you know how the resulting SQL statment looks, you can more easily create an injection fragment to short-circuit the `DeletedAt` filter
+7. Use the information from the previous section to craft a new search string that short-circuits the `DeletedAt` filter in the SQL.
 >    [Hint](Hints#Christmas)
 8. Add the "Christmas Super-Surprise-Box (2014 Edition)" to your basket.
 9. Checkout.
