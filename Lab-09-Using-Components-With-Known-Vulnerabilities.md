@@ -1,7 +1,7 @@
 # Using Components With Known Vulnerabilities
 After you've logged in to the Juice Shop, it uses Json Web Tokens (JWTs) to authenticate any subsequent requests. The tokens consist of 3 separate parts. First is the header describing the token. After the header, the payload part typically contains a unique identifier for your session, along with various other information that pertains to you as a user of the site, but isn't secret. The last part may contain a *cryptographic signature*, created by the issuer (in this case, the juice shop). Ideally, when a system utilizes JWTs it should inspect the signature and completely disregard any tokens without a valid signature (from a trusted party). The sections are Base64Url-encoded, and separated by punctuation characters (`.`), so the structure is `<header>.<payload>.<signature>`.
 
-Let's test how the Juice Shop deals with JWTs.
+Knowing that the shop uses JWTs is useful, since there [might be vulnerabilities in related libraries](https://www.npmjs.com/advisories/17). Let's see if the Juice Shop contains the JWT component with a known vulnerability.
 
 ## Challenge "Forge an essentially unsigned JWT token"
 ### Inspect an authentic JWT
