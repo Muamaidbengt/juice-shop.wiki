@@ -68,4 +68,3 @@ Now that you know how the resulting SQL statment looks, you can more easily crea
 ## Recommended reading
 - [OWASP Top 10-2017:A1 Injection](https://www.owasp.org/index.php/Top_10-2017_A1-Injection)
 - [Injection Flaws on the OWASP Wiki](https://www.owasp.org/index.php/Injection_Flaws)
-- [Running an SQL Injection attack - Computerphile](https://www.youtube.com/watch?v=ciNHn38EyRc)
