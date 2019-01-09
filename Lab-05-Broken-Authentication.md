@@ -32,3 +32,4 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 
 ## Recommended reading
 - [OWASP Top 10-2017:A2 Broken Authentication](https://www.owasp.org/index.php/Top_10-2017_A2-Broken_Authentication)
+- [Cookie Stealing - Computerphile](https://www.youtube.com/watch?v=T1QEs3mdJoc)
