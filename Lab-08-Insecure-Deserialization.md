@@ -20,8 +20,8 @@ The Juice Shop allows customers to give feedback in the form of comments and a 1
 ### Forge a zero-star rating using Postman
 14. Copy the request payload JSON from your previously created three-star rating.
 15. Open Postman and create a new request (save it to your previous collection if you want).
-16. Change the request type to POST.
-17. Set the Body content type to Raw and change the mime type from Text to JSON(application/json).
+16. Change the request type to `POST`.
+17. Set the Body content type to Raw and change the mime type from Text to `JSON(application/json)`.
 18. Paste the request payload as the body, but change the rating to 0.
 19. Copy the request URL from the developer tools into Postman.
 20. Send the request from Postman.
