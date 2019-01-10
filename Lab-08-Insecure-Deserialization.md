@@ -44,7 +44,7 @@ The Juice Shop also allows customers to send more formal complaints, requests fo
 7. Create a new request in Postman.
 8. Set the type to POST
 9. Copy the request URL from the request in devtools
-10. Set the Body type to form-data
+10. Set the Body type to `form-data`
 11. Add a new row with the key `file`.
 12. Set the row type to "File" and set it to [a non-pdf file](https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us#/media/File:Aybabtu.png).
 13. Send the request.
