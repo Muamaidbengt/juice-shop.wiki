@@ -56,6 +56,7 @@ We don't know how the products listing is implemented, but a naive guess is that
 
 ### Attempt to list all products by injecting a short-circuiting filter
 Now that you know how the resulting SQL statment looks, you can more easily create an injection fragment to short-circuit the `DeletedAt` filter
+
 7. Use the information from the previous section to craft a new search string that short-circuits the `DeletedAt` filter in the SQL.
 >    [Hint](Hints#Christmas)
 8. Add the "Christmas Super-Surprise-Box (2014 Edition)" to your basket.
