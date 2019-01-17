@@ -28,6 +28,7 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 13. Check if any of the fuzzed requests generated anything useful.
 
 ## Questions
+- What is the password for `admin@juice-sh.op`?
 - How could this vulnerability be negated in the application?
 
 ## Recommended reading
