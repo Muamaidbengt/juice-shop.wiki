@@ -7,7 +7,10 @@ In Lab 1, we noticed that the username/password verification subsystem appears t
 1. Go to the login form.
 2. Enter `'changeme` (including the apostrophe `'`) as the email and `secret` as the password.
 3. Login.
-4. Inspect the error message. Can you see how/where your input (`'changeme` and `secret`) was used?
+4. Inspect the error message. 
+
+### Questions
+- Can you see how/where your input (`'changeme` and `secret`) was used?
 
 ### Circumvent the login logic using a simple SQL injection 
 The error message strongly suggests that the login function is susceptible to SQL injection attacks. Specifically, it looks like we might be able to short-circuit the logic that checks for the correct username/password combination, by inserting SQL fragments as the email. 
@@ -16,9 +19,9 @@ The error message strongly suggests that the login function is susceptible to SQ
 2. Enter `' or 1=1;--` as the email and any password.
 3. Login.
 4. Check if the system treats you as a logged in user, e.g. by adding items to the basket.
-5. Which user do you think you are logged in as?
 
 ### Questions
+- Which user do you think you are logged in as?
 - What happened on the back-end during this scenario? 
   - What do you think the SQL code looked like that got executed?
 
