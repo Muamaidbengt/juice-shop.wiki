@@ -7,7 +7,7 @@ The Juice Shop allows customers to give feedback in the form of comments and a 1
 2. Open the Developer tools (F12) in your browser.
 3. Enter a comment and solve the CAPTCHA equation, but do not select any stars for your rating.
 4. Notice how the submit button is disabled? Go to the Elements tab of the Developer tools and select the corresponding `<button>` tag. 
-5. Remove the `disabled="disabled"` attribute from the button.
+5. Use Devtools to enable the button.
 6. Submit the review.
 7. Go to the Network tab of the developer tools and inspect the request.
 8. Do you think the rating was accepted by the system?
