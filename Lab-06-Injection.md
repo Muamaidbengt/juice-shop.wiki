@@ -52,7 +52,7 @@ We don't know how the products listing is implemented, but a naive guess is that
 1. Login as any user. Create a new user if you need to.
 2. Open the network tab of your developer tools in your browser.
 3. Search for `';--` in the Juice Shop.
-4. Notice that the developer tools shows a failed request. 
+4. Notice that the developer tools shows a failed request (i.e. a request shown in red and with the status code 500)
 5. Click the request in the developer tools to inspect it.
 >    Depending on which browser/version you're using, you might need to expand the response to view all of it.
 6. Notice how the response contains the SQL statement being used (and where your search input was inserted).
