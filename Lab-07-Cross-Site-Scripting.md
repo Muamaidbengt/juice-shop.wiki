@@ -36,7 +36,7 @@ Showing annoying popups to yourself might seem pointless, but can it be used to 
 4. Inspect the request in devtools.
 ### Create a new user and attempt to inject javascript in the e-mail address field
 5. Create a new user just like before, but enter `<script>alert("XSS")</script>` as the e-mail address.
-6. Use the devtools to enable the submit button and create the user.
+6. Use the devtools to [enable the submit button](https://www.w3schools.com/tags/att_input_disabled.asp) and create the user.
 7. Inspect the request in devtools. Do you notice anything missing from it? Why might it be missing?
 ### Create a new account using Postman instead of your browser 
 8. Start Postman (you don't need to register for an account).
