@@ -4,12 +4,12 @@
 
 # Challenge XSS Tier 0
 ### Inject javascript into the order tracking form
-2. Open the devtools in your browser (and keep it open during this lab).
+2. Open Devtools in your browser (and keep it open during this lab).
 3. Log in as any user.
 4. Use the order tracking form to inject javascript code
    - Go to the order tracking form.
    - Enter `<script>alert("XSS")</script>`.
-   - Use the Devtools to inspect the server response.
+   - Use Devtools to inspect the server response.
 5. Notice how the code you injected is included in the server response (i.e. it is *reflected* back to the client). 
 
 # Challenge XSS Tier 1
@@ -17,7 +17,7 @@
 1. In the product search bar, enter `<h1>huge text</h1>` and hit search.
 2. Notice how the text you entered appears in the search results page, and that it seems to be formatted as a heading (i.e. quite large text). Also notice what the current URL is in the address field of your browser.
 4. Now search for `<script>alert("XSS")</script>` in the product search bar.
-5. Use the Devtools to inspect the server response.
+5. Use Devtools to inspect the server response.
 
 ### Inject javascript into the URL
 Showing annoying popups to yourself might seem pointless, but can it be used to annoy someone else as well?
@@ -31,12 +31,12 @@ Showing annoying popups to yourself might seem pointless, but can it be used to 
 # Challenge XSS Tier 2
 ### Create a new user, and inspect the requests that are made in the application
 1. Go to the new user registration form.
-2. Open the devtools.
+2. Open Devtools.
 3. Create a new user, using valid values for e-mail, password etc.
 4. Inspect the request in devtools.
 ### Create a new user and attempt to inject javascript in the e-mail address field
 5. Create a new user just like before, but enter `<script>alert("XSS")</script>` as the e-mail address.
-6. Use the devtools to [enable the submit button](https://www.w3schools.com/tags/att_input_disabled.asp) and create the user.
+6. Use Devtools to [enable the submit button](https://www.w3schools.com/tags/att_input_disabled.asp) and create the user.
 7. Inspect the request in devtools. Do you notice anything missing from it? Why might it be missing?
 ### Create a new account using Postman instead of your browser 
 8. Start Postman (you don't need to register for an account).
