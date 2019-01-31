@@ -45,7 +45,7 @@ Showing annoying popups to yourself might seem pointless, but can it be used to 
 11. Set the body to `raw` and change the type from `Text` to `JSON (application/json)`.
 12. Copy the URL from the request in devtools and paste it into Postman.
 13. Expand the Request Payload for the request in devtools, and copy it (a JSON object) into the Postman body.
->>> You might need to click "view source" in order to copy the JSON object including curly brackets.
+> You might need to click "view source" in order to copy the JSON object including curly brackets.
 14. Alter the payload in Postman and add `"email": "<script>alert(\"XSS\")</script>"`.
 15. Submit the request using Postman.
 ### Login as a different user (i.e. the victim) to see if the attack succeeded
