@@ -44,6 +44,7 @@ For this lab, we're going to use the administration view though.
 
 ### Questions
 - What do you think the SQL code looked like that got executed?
+  - What is the major difference between this scenario and the previous?
 
 ## Challenge "Order the Christmas special offer of 2014"
 The Juice Shop might contain certain products that are not offered for sale (e.g. because they're out of stock or are not yet up for sale). Since they're not available, these products probably won't show up in search results etc. since that would just frustrate the customer. Let's see if we can find (and order) such a product anyway.
