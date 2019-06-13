@@ -21,7 +21,7 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 9. Right click the POST request and choose Attack -> Fuzz.
 10. In the bottom-left section, you can see the Body of the HTTP POST request you triggered manually.
 11. In the Body, select the string `replaceme` and then click Add.
-12. Click Add and add a File Fuzzer, using the dictionary you downloaded in step 1 as the source. This means ZAP will repeat the HTTP POST request once for each password from the password dictionary (i.e. 100 times).
+12. Click Add and add a File payload, using the dictionary you downloaded in step 1 as the source. This means ZAP will repeat the HTTP POST request once for each password from the password dictionary (i.e. 100 times).
 
 ### Use ZAP to perform a password brute force attack on the Juice Shop
 13. Start the Fuzzer and wait a couple of seconds for it to complete.
@@ -30,7 +30,7 @@ This lab assumes that the attacker (i.e. you) knows there is an admin account na
 
 ## Questions
 - What is the password for `admin@juice-sh.op`?
-- How could this vulnerability be negated in the application?
+- It's demonstrably possible to perform a brute-force attack to gain unauthorized access to the system. How could this vulnerability be negated in this type of application?
 
 ## Recommended reading
 - [OWASP Top 10-2017:A2 Broken Authentication](https://www.owasp.org/index.php/Top_10-2017_A2-Broken_Authentication)
