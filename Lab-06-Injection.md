@@ -38,7 +38,7 @@ For this lab, we're going to use the administration view though.
 
 ### Perform a SQL injection attack to login specifically as Jim 
 4. Go to the login form.
-5. Enter Jims email address followed by `';--` as the email and any password.
+5. Enter Jims email address followed by `';--` in the email field and any string in the password field.
 6. Check if the system treats you as a logged in user, e.g. by going to the administration view.
 
 ### Questions
