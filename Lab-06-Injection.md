@@ -47,7 +47,7 @@ For this lab, we're going to use the administration view though.
 ## Challenge "Order the Christmas special offer of 2014"
 The Juice Shop might contain certain products that are not offered for sale (e.g. because they're out of stock or are not yet up for sale). Since they're not available, these products probably won't show up in search results etc. since that would just frustrate the customer. Let's see if we can find (and order) such a product anyway.
 
-We don't know how the products listing is implemented, but a naive guess is that when searching for `widget`, the system will execute a SQL query similar to `SELECT * FROM Product WHERE Name LIKE '%widget%' AND IsAvailable = 1`. If that is the case, then we could short-circuit the `IsAvailable` check by injecting a SQL comment. Comments in many SQL dialects are indicated by `--` or enclosed in `/* */`.
+We don't know how the products listing is implemented, but a naive guess is that when searching for `widget`, the system will execute a SQL query similar to `SELECT * FROM Product WHERE Name LIKE '%widget%' AND IsAvailable = 1`. If that is the case, then we could short-circuit the `IsAvailable` check by injecting a SQL comment. Comments in many SQL dialects are indicated by `--` or enclosed in `/* */`. Following our naive guess, we'd want to execute the SQL query `SELECT * FROM Product WHERE Name LIKE '%widget%';-- AND IsAvailable = 1`, causing `IsAvailable = 1` to be treated as a comment and thus excluding it from the actual evaluation.
 
 ### Attempt to list all products by injecting a SQL comment
 1. Login as any user. Create a new user if you need to.
