@@ -10,10 +10,11 @@ In Lab 1, we noticed that the username/password verification subsystem appears t
 4. Inspect the error message. 
 
 ### Questions
-- Can you see how/where your input (`'changeme` and `secret`) was used?
+- Can you see how/where your input values (`'changeme` and `secret`) were used?
+- Why do you think these particular input values caused an error? 
 
 ### Circumvent the login logic using a simple SQL injection 
-The error message strongly suggests that the login function is susceptible to SQL injection attacks. Specifically, it looks like we might be able to short-circuit the logic that checks for the correct username/password combination, by inserting SQL fragments as the email. 
+The error message strongly suggests that the login function is susceptible to SQL injection attacks. Specifically, it looks like we might be able to short-circuit the logic that checks for the correct username/password combination, by entering SQL fragments in the email input field. 
 
 1. Go to the login form.
 2. Enter `' or 1=1;--` as the email and any password.
