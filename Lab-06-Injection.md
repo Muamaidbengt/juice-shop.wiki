@@ -22,9 +22,10 @@ The error message strongly suggests that the login function is susceptible to SQ
 4. Check if the system treats you as a logged in user, e.g. by adding items to the basket.
 
 ### Questions
-- Which user do you think you are logged in as?
+- Which user do you think you are logged in as?  
 - What happened on the back-end during this scenario? 
   - What do you think the SQL code looked like that got executed?
+  - Why did you end up as this particular user?
 
 ## Challenge "Login Jim"
 In this lab, we're going to try logging in as a specific user (Jim). First, you need to get Jims user name. Fortunately, the Juice Shop lists all registered users in the administration view. For a different application, you could try finding Jim on LinkedIn and then guessing Jims email address based on his current employer. You could also use some sort of social engineering to get hold of his user name.
